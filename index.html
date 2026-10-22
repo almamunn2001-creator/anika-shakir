@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nikah of Anika & Shakir</title>
-    <meta name="description" content="You are cordially invited to the Nikah of Anika Tabassum & Rohmotulla Shakir — Sunday, 20 December 2026, Nijmehar Kazi Bari, Shahrasti, Chandpur.">
+    <meta name="description" content="You are cordially invited to the Nikah of Anika Tabassum & Rahmat Shakir — Sunday, 20 December 2026, Nijmehar Kazi Bari, Shahrasti, Chandpur.">
     <meta name="theme-color" content="#0f3b2e">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Nikah of Anika Tabassum & Rohmotulla Shakir">
+    <meta property="og:title" content="Nikah of Anika Tabassum & Rahmat Shakir">
     <meta property="og:description" content="Sunday, 20 December 2026 · After Duhr · Nijmehar Kazi Bari, Shahrasti, Chandpur">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f3b2e'/><text x='50' y='70' font-size='60' font-family='serif' text-anchor='middle' fill='%23d4af6a'>%26</text></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -50,7 +50,7 @@
             margin: 0 auto;
             background: linear-gradient(180deg, var(--ivory) 0%, var(--ivory-deep) 100%);
             border-radius: 280px 280px 18px 18px;
-            padding: 72px 28px 40px;
+            padding: 56px 28px 40px;
             text-align: center;
             box-shadow:
                 0 0 0 2px var(--gold),
@@ -76,8 +76,8 @@
             transform-origin: top center;
             animation: sway 6s ease-in-out infinite;
         }
-        .lantern.left { left: 13%; }
-        .lantern.right { right: 13%; animation-delay: -3s; }
+        .lantern.left { left: 9%; }
+        .lantern.right { right: 9%; animation-delay: -3s; }
         .lantern .glow {
             animation: flicker 3s ease-in-out infinite;
         }
@@ -93,6 +93,7 @@
         }
 
         .bismillah {
+            padding: 0 26px;
             font-family: 'Amiri', serif;
             font-size: clamp(1.6rem, 6vw, 2.1rem);
             color: var(--gold-deep);
@@ -161,8 +162,8 @@
 
         /* Countdown */
         .countdown-wrap {
-            margin: 30px -10px 8px;
-            padding: 24px 12px 22px;
+            margin: 16px -10px 8px;
+            padding: 18px 12px 16px;
             background: var(--emerald);
             border-radius: 14px;
             box-shadow: inset 0 0 0 1px var(--gold-deep), inset 0 0 0 5px var(--emerald), inset 0 0 0 6px rgba(201, 164, 92, 0.4);
@@ -312,6 +313,32 @@
             color: rgba(230, 201, 138, 0.7);
         }
 
+
+        .hero-names {
+            font-family: 'Great Vibes', cursive;
+            font-size: clamp(2.6rem, 12vw, 3.4rem);
+            color: var(--emerald);
+            line-height: 1.1;
+            margin: 6px 0 0;
+        }
+        .hero-names span { color: var(--gold-deep); }
+
+        .about {
+            margin-top: 10px;
+            font-size: 1rem;
+            line-height: 1.45;
+            color: var(--emerald-soft);
+        }
+
+        .compliments {
+            max-width: 560px;
+            margin: 26px auto 0;
+            text-align: center;
+            color: var(--ivory);
+        }
+        .compliments .caps { color: var(--gold-light); }
+        .compliments .names { margin-top: 6px; font-size: 1.1rem; line-height: 1.7; }
+
         /* Entrance */
         .reveal {
             opacity: 0;
@@ -326,7 +353,7 @@
         }
 
         @media (max-width: 380px) {
-            .card { padding: 64px 18px 32px; border-radius: 200px 200px 16px 16px; }
+            .card { padding: 52px 18px 32px; border-radius: 200px 200px 16px 16px; }
             .card::before { border-radius: 190px 190px 8px 8px; }
             .caps { letter-spacing: 0.16em; }
             .actions { grid-template-columns: 1fr; }
@@ -360,27 +387,9 @@
         <p class="caps gold">In the name of Allah,<br>the Most Gracious, the Most Merciful</p>
     </section>
 
-    <div class="divider" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 0 L10 6 L16 8 L10 10 L8 16 L6 10 L0 8 L6 6 Z" fill="currentColor"/></svg></div>
+    <p class="hero-names reveal" style="animation-delay:.1s">Anika <span>&amp;</span> Shakir</p>
 
-    <p class="caps intro reveal" style="animation-delay:.15s">Together with their families<br>request the honour of your presence<br>at the Nikah of their beloved children</p>
-
-    <section class="person reveal" style="animation-delay:.3s">
-        <p class="caps gold">The Bride</p>
-        <h1 class="name">Anika Tabassum</h1>
-        <p class="parents-label">Daughter of</p>
-        <p class="parents">Mufti Alhaz Kazi Mowlana Salimullah<br>&amp; Jannatun Naim</p>
-    </section>
-
-    <p class="ampersand reveal" style="animation-delay:.45s" aria-hidden="true">&amp;</p>
-
-    <section class="person reveal" style="animation-delay:.6s">
-        <p class="caps gold">The Groom</p>
-        <h2 class="name">Rohmotulla Shakir</h2>
-        <p class="parents-label">Son of</p>
-        <p class="parents">Mowlana Fojlul Haque<br>&amp; Selina Begum</p>
-    </section>
-
-    <section class="countdown-wrap reveal" style="animation-delay:.75s" aria-live="polite">
+    <section class="countdown-wrap reveal" style="animation-delay:.15s" aria-live="polite">
         <p class="caps">Counting down to the Nikah</p>
         <div class="countdown" id="countdown">
             <div class="unit"><span class="num" id="cd-days">--</span><span class="lbl">Days</span></div>
@@ -394,37 +403,59 @@
         </p>
     </section>
 
+    <div class="divider" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M8 0 L10 6 L16 8 L10 10 L8 16 L6 10 L0 8 L6 6 Z" fill="currentColor"/></svg></div>
+
+    <p class="caps intro reveal" style="animation-delay:.3s">Together with their families<br>request the honour of your presence<br>at the Nikah of their beloved children</p>
+
+    <section class="person reveal" style="animation-delay:.3s">
+        <p class="caps gold">The Bride</p>
+        <h1 class="name">Anika Tabassum</h1>
+        <p class="parents-label">Daughter of</p>
+        <p class="parents">Mufti Alhaz Kazi Mowlana Salimullah<br>&amp; Jannatun Naim</p>
+        <p class="about">3rd year, Department of Zoology<br>University of Dhaka</p>
+    </section>
+
+    <p class="ampersand reveal" style="animation-delay:.45s" aria-hidden="true">&amp;</p>
+
+    <section class="person reveal" style="animation-delay:.6s">
+        <p class="caps gold">The Groom</p>
+        <h2 class="name">Rahmat Shakir</h2>
+        <p class="parents-label">Son of</p>
+        <p class="parents">Mowlana Fojlul Haque<br>&amp; Selina Rahman</p>
+        <p class="about">Graduate, Institute of Education and Research (IER)<br>University of Dhaka<br>Selected General Instructor, 44th BCS</p>
+    </section>
+
     <section class="details reveal" style="animation-delay:.9s">
         <div class="detail">
             <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
             <p class="caps gold">Sunday</p>
             <p class="main">20 December 2026</p>
-            <p class="sub">Rajab 1448 AH</p>
+            <p class="sub">10 Rajab 1448 AH</p>
         </div>
         <div class="detail">
             <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
             <p class="caps gold">Time</p>
             <p class="main">After Duhr</p>
-            <p class="sub">Approx. 2:00 PM</p>
+            <p class="sub">(Approx. 2 PM)</p>
         </div>
         <div class="detail">
             <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span>
             <p class="caps gold">Venue</p>
             <p class="main">Nijmehar Kazi Bari</p>
-            <p class="sub">(Near Jameya Oadudia Madrasa)<br>Shahrasti, Chandpur</p>
+            <p class="sub">(Jameya Oadudia Madrasa Nearby)<br>Shahrasti, Chandpur</p>
         </div>
     </section>
 
     <div class="actions reveal" style="animation-delay:1.05s">
-        <a class="btn primary wide" href="https://www.google.com/maps/search/?api=1&amp;query=Nijmehar+Kazi+Bari+Shahrasti+Chandpur" target="_blank" rel="noopener">
+        <a class="btn primary wide" href="https://maps.app.goo.gl/6r57482TuR4t7bMf9" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
             Get Directions
         </a>
-        <a class="btn outline" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Nikah%20of%20Anika%20%26%20Shakir&amp;dates=20261220T080000Z/20261220T110000Z&amp;details=Nikah%20of%20Anika%20Tabassum%20%26%20Rohmotulla%20Shakir%2C%20after%20Duhr.&amp;location=Nijmehar%20Kazi%20Bari%2C%20Shahrasti%2C%20Chandpur" target="_blank" rel="noopener">
+        <a class="btn outline" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Nikah%20of%20Anika%20%26%20Shakir&amp;dates=20261220T080000Z/20261220T110000Z&amp;details=Nikah%20of%20Anika%20Tabassum%20%26%20Rahmat%20Shakir%2C%20after%20Duhr.&amp;location=Nijmehar%20Kazi%20Bari%2C%20Shahrasti%2C%20Chandpur" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
             Save Date
         </a>
-        <a class="btn outline" href="tel:+8801721321530">
+        <a class="btn outline" href="tel:+8801716903735">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
             Call RSVP
         </a>
@@ -440,9 +471,14 @@
     <p class="rsvp">
         <span class="caps gold">Kindly RSVP</span><br>
         Mufti Mowlana Kazi Salimullah<br>
-        <a href="tel:+8801721321530">01721321530</a>
+        <a href="tel:+8801716903735">01716903735</a>
     </p>
 </main>
+
+<section class="compliments">
+    <p class="caps">With best compliments from</p>
+    <p class="names">Mahfuj · Muntaha · Tanvir · Nafi<br>Sumaiyea · Jawher · Ahnaf</p>
+</section>
 
 <p class="footer">Your duas and presence are our greatest gift</p>
 
